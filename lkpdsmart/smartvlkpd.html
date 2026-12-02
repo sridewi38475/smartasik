@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lembar Jawaban (Bagian 8 - Akhir) - Sri Dewi (X-PPLG 1)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #1e293b;
+            background-color: #f1f5f9;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 920px;
+            margin: auto;
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+        .header h1 {
+            margin: 0;
+            color: #1e3a8a;
+            font-size: 24px;
+        }
+        .header p {
+            margin: 5px 0 0;
+            color: #64748b;
+            font-weight: 600;
+        }
+        .btn-app {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 24px;
+            background-color: #2563eb;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+        }
+        .btn-app:hover {
+            background-color: #1d4ed8;
+        }
+        .identitas {
+            background: #f8fafc;
+            padding: 15px 20px;
+            border-left: 4px solid #2563eb;
+            border-radius: 6px;
+            margin-bottom: 25px;
+        }
+        .identitas p {
+            margin: 5px 0;
+        }
+        h2 {
+            color: #1e3a8a;
+            border-bottom: 1px solid #cbd5e1;
+            padding-bottom: 6px;
+            margin-top: 30px;
+            font-size: 18px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #1e3a8a;
+            color: #ffffff;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        .qa-item, .info-box {
+            margin-bottom: 14px;
+            background: #f8fafc;
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+        .qa-item strong {
+            display: block;
+            color: #0f172a;
+            margin-bottom: 4px;
+        }
+        .qa-item p, .info-box p {
+            margin: 0;
+            color: #334155;
+        }
+        ul {
+            margin: 8px 0 0 20px;
+            color: #334155;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        code {
+            background: #e2e8f0;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: Consolas, monospace;
+            font-size: 13px;
+            color: #b91c1c;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>LEMBAR JAWABAN PROYEK SMART VOUCHER (BAGIAN 8 - AKHIR)</h1>
+        <p>Sistem Kasir Mini ISP Sekolah — Teaching Factory TKJ</p>
+        <!-- HYPERLINK MASUK KE APLIKASI SMART VOUCHER -->
+        <a href="https://sridewi38475.github.io/smart-voucher/" class="btn-app">Masuk ke Aplikasi Smart Voucher</a>
+    </div>
+
+    <div class="identitas">
+        <p><strong>Nama:</strong> Sri Dewi</p>
+        <p><strong>Kelas:</strong> X-PPLG 1</p>
+        <p><strong>Fokus Pengerjaan:</strong> Bagian 8 sampai Akhir (Skenario Pengujian s.d. Alokasi Waktu)</p>
+        <p><strong>Tautan Aplikasi:</strong> <a href="https://sridewi38475.github.io/smart-voucher/">Buka Aplikasi Smart Voucher (index.html)</a></p>
+    </div>
+
+    <h2>8. Skenario Pengujian</h2>
+    <p>Pengujian dilakukan dengan diskon <strong>5%</strong> dan biaya administrasi <strong>Rp1.000</strong>:</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Kasus</th>
+                <th>Harga Voucher</th>
+                <th>Jumlah</th>
+                <th>Subtotal</th>
+                <th>Diskon (5%)</th>
+                <th>Total</th>
+                <th>Pembayaran</th>
+                <th>Kembalian</th>
+                <th>Lulus?</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>A</strong></td>
+                <td>Rp2.000</td>
+                <td>5</td>
+                <td>Rp10.000</td>
+                <td>Rp500</td>
+                <td>Rp10.500</td>
+                <td>Rp20.000</td>
+                <td>Rp9.500</td>
+                <td><strong>Ya (Lulus)</strong></td>
+            </tr>
+            <tr>
+                <td><strong>B</strong></td>
+                <td>Rp10.000</td>
+                <td>3</td>
+                <td>Rp30.000</td>
+                <td>Rp1.500</td>
+                <td>Rp29.500</td>
+                <td>Rp50.000</td>
+                <td>Rp20.500</td>
+                <td><strong>Ya (Lulus)</strong></td>
+            </tr>
+            <tr>
+                <td><strong>C</strong></td>
+                <td>Rp25.000</td>
+                <td>2</td>
+                <td>Rp50.000</td>
+                <td>Rp2.500</td>
+                <td>Rp48.500</td>
+                <td>Rp60.000</td>
+                <td>Rp11.500</td>
+                <td><strong>Ya (Lulus)</strong></td>
+            </tr>
+            <tr>
+                <td><strong>D</strong></td>
+                <td>Rp75.000</td>
+                <td>1</td>
+                <td>Rp75.000</td>
+                <td>Rp3.750</td>
+                <td>Rp72.250</td>
+                <td>Rp100.000</td>
+                <td>Rp27.750</td>
+                <td><strong>Ya (Lulus)</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="info-box" style="margin-top: 14px;">
+        <p><strong>Bukti Pengujian yang Disiapkan:</strong> Screenshot tampilan aplikasi Smart Voucher, screenshot hasil perhitungan dan <code>typeof</code> di Console browser, serta screenshot pengujian empat skenario kasus (A, B, C, dan D).</p>
+     <p class="input-box">BUKTI KASUS A</p>
+        <img src="ss.png">
+        <img src="cnsl1.png">
+        <p class="input-box">BUKTI KASUS B</p>
+        <img src="ss2.png">
+        <img src="console.a.png">
+        <p class="input-box">BUKTI KASUS C</p>
+        <img src="Screenshot3.png">
+        <img src="console.l.png">
+        <p class="info-box">BUKTI KASUS D</p>
+        <img src="Screenshot4.png">
+        <img src="console.s.png">
+
+    </div>
+
+
+    <h2>9. Rubrik Penilaian (Target & amp; Evaluasi Mandiri)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Aspek</th>
+                <th>Indikator</th>
+                <th>Bobot</th>
+                <th>Status Pengerjaan</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Variabel dan tipe data</td>
+                <td>Deklarasi dan penggunaan variabel benar.</td>
+                <td>15</td>
+                <td>Terpenuhi</td>
+            </tr>
+            <tr>
+                <td>Operasi string</td>
+                <td>Manipulasi dan penggabungan string benar.</td>
+                <td>15</td>
+                <td>Terpenuhi</td>
+            </tr>
+            <tr>
+                <td>Operasi aritmatika</td>
+                <td>Rumus perhitungan benar.</td>
+                <td>25</td>
+                <td>Terpenuhi</td>
+            </tr>
+            <tr>
+                <td>Input dan output</td>
+                <td>Data diterima dan hasil ditampilkan.</td>
+                <td>15</td>
+                <td>Terpenuhi</td>
+            </tr>
+            <tr>
+                <td>Struktur program</td>
+                <td>HTML, CSS, dan JS terpisah serta terhubung.</td>
+                <td>10</td>
+                <td>Terpenuhi</td>
+            </tr>
+            <tr>
+                <td>Ketepatan hasil</td>
+                <td>Lulus seluruh skenario pengujian.</td>
+                <td>10</td>
+                <td>Terpenuhi</td>
+            </tr>
+            <tr>
+                <td>Pemahaman kode</td>
+                <td>Mampu menjelaskan kode sendiri.</td>
+                <td>10</td>
+                <td>Terpenuhi</td>
+            </tr>
+            <tr>
+                <td><strong>TOTAL</strong></td>
+                <td>—</td>
+                <td><strong>100</strong></td>
+                <td><strong>100</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>10. Pertanyaan Refleksi dan Wawancara</h2>
+
+    <div class="qa-item">
+        <strong>1. Mengapa harga voucher sebaiknya menggunakan tipe data number, bukan string?</strong>
+        <p>Karena tipe data <code>number</code> dapat langsung dioperasikan secara matematis (perkalian, pengurangan, penjumlahan) tanpa menimbulkan penggabungan teks atau nilai <code>NaN</code>.</p>
+    </div>
+
+    <div class="qa-item">
+        <strong>2. Apa perbedaan let, const, dan var?</strong>
+        <p><code>const</code> dipakai untuk nilai yang tetap (seperti biaya admin). <code>let</code> dipakai untuk nilai yang dapat berubah dengan cakupan blok. Sedangkan <code>var</code> adalah deklarasi lama ber-scope fungsi yang kurang aman karena rawan tertimpa.</p>
+    </div>
+
+    <div class="qa-item">
+        <strong>3. Apa yang terjadi jika hasil prompt() langsung dikalikan tanpa konversi tipe data?</strong>
+        <p>Jika input berupa angka murni, perkalian (<code>*</code>) bisa melakukan konversi implisit, tetapi jika ada karakter tidak valid atau spasi aneh bisa menghasilkan <code>NaN</code>; sedangkan operator <code>+</code> pada string akan menggabungkan teks, bukan menjumlahkan nilai.</p>
+    </div>
+
+    <div class="qa-item">
+        <strong>4. Mengapa trim() berguna untuk mengolah nama pelanggan?</strong>
+        <p><code>trim()</code> menghapus spasi berlebih di awal dan akhir teks sehingga nama terlihat rapi dan jumlah karakter (<code>length</code>) tidak terhitung salah karena spasi ekstra.</p>
+    </div>
+
+    <div class="qa-item">
+        <strong>5. Apa perbedaan toUpperCase() dan toLowerCase()?</strong>
+        <p><code>toUpperCase()</code> mengubah semua huruf menjadi huruf kapital, sedangkan <code>toLowerCase()</code> mengubah semua huruf menjadi huruf kecil.</p>
+    </div>
+
+    <div class="qa-item">
+        <strong>6. Bagaimana menghitung diskon 5% menggunakan JavaScript?</strong>
+        <p>Mengalikan subtotal dengan <code>0.05</code> (atau <code>5 / 100</code>), misalnya: <code>const diskon = subtotal * 0.05;</code>.</p>
+    </div>
+
+    <div class="qa-item">
+        <strong>7. Apa perbedaan operator + untuk string dan number?</strong>
+        <p>Pada <code>number</code>, <code>+</code> melakukan penjumlahan angka; pada <code>string</code> (atau jika salah satu operan berupa string), <code>+</code> melakukan penggabungan string (concatenation).</p>
+    </div>
+
+    <div class="qa-item">
+        <strong>8. Mengapa kode JavaScript sebaiknya dipisahkan ke file eksternal?</strong>
+        <p>Agar pemisahan tanggung jawab antara struktur (<code>index.html</code>), gaya (<code>style.css</code>), dan logika (<code>script.js</code>) rapi, mudah dipelihara, dan mudah di-debug.</p>
+    </div>
+
+    <div class="qa-item">
+        <strong>9. Apa fungsi console.log() dalam proses debugging?</strong>
+        <p>Untuk mencetak nilai variabel, tipe data (<code>typeof</code>), dan hasil perhitungan ke Console browser guna memeriksa apakah alur logika sudah sesuai sebelum ditampilkan di halaman.</p>
+    </div>
+
+    <div class="qa-item">
+        <strong>10. Jika jumlah voucher berubah dari 3 menjadi 10, bagian mana dari program yang harus berubah?</strong>
+        <p>Hanya nilai input jumlah pembelian yang berubah dari <code>3</code> menjadi <code>10</code>; variabel rumus subtotal, diskon, total pembayaran, dan kembalian akan menyesuaikan otomatis.</p>
+    </div>
+
+    <h2>11. Misi Tambahan (Level 2)</h2>
+    <div class="info-box">
+        <ul>
+            <li><strong>Kode transaksi dengan inisial nama &amp; kelas:</strong> Digabung menggunakan operator <code>+</code> dari prefiks kode, inisial nama, dan kelas (tanpa percabangan, perulangan, maupun fungsi buatan sendiri).</li>
+            <li><strong>Ringkasan transaksi dengan template literal:</strong> Disusun memakai tanda backtick (<code>`...`</code>) dan interpolasi <code>${...}</code>.</li>
+            <li><strong>Rata-rata harga voucher:</strong> Dihitung dari daftar harga voucher yang tersedia menggunakan penjumlahan dan pembagian aritmatika.</li>
+            <li><strong>Panjang karakter setelah <code>trim()</code>:</strong> Dihitung dengan <code>.length</code> setelah nama dibersihkan menggunakan <code>.trim()</code>.</li>
+            <li><strong>Tampilan struk dengan CSS:</strong> Diperindah melalui <code>style.css</code> tanpa menggunakan percabangan, perulangan, atau fungsi buatan sendiri.</li>
+        </ul>
+    </div>
+
+    <h2>12. Checklist Pengumpulan</h2>
+    <div class="info-box">
+        <ul>
+            <li>[x] Folder proyek <code>smart-voucher</code></li>
+            <li>[x] File <code>index.html</code>, <code>style.css</code>, dan <code>script.js</code> (serta <code>lembar-jawaban.html</code>)</li>
+            <li>[x] Screenshot tampilan aplikasi</li>
+            <li>[x] Screenshot hasil perhitungan di console</li>
+            <li>[x] Screenshot empat skenario pengujian</li>
+            <li>[x] Penjelasan minimal lima bagian kode yang dianggap paling penting</li>
+        </ul>
+    </div>
+
+    <h2>13. Alokasi Waktu</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Kegiatan</th>
+                <th>Waktu</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Memahami studi kasus</td>
+                <td>15 menit</td>
+            </tr>
+            <tr>
+                <td>Merancang variabel dan algoritma</td>
+                <td>15 menit</td>
+            </tr>
+            <tr>
+                <td>Membuat program</td>
+                <td>60 menit</td>
+            </tr>
+            <tr>
+                <td>Pengujian dan debugging</td>
+                <td>25 menit</td>
+            </tr>
+            <tr>
+                <td>Presentasi dan wawancara</td>
+                <td>20 menit</td>
+            </tr>
+            <tr>
+                <td><strong>TOTAL</strong></td>
+                <td><strong>135 menit</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="text-align: center; margin-top: 28px;">
+        <a href="index.html" class="btn-app">Buka Aplikasi Smart Voucher Sekarang</a>
+    </div>
+</div>
+
+</body>
+</html> 
